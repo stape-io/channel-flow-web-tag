@@ -1,0 +1,5 @@
+homepage: 'https://stape.io/'
+documentation: 'https://github.com/stape-io/channel-flow-web-tag'
+versions:
+  - sha: a07c89211410716c9a12587e4c92cdf45dc9de51
+    changeNotes: Initial release.
